@@ -14,14 +14,17 @@ Information & Documentation: https://www.postgresql.org/docs/9.6/static/release-
 
 # Packages:
 npm(1) -- a JavaScript package manager 
-Information & Documentation: https://www.npmjs.com/ 
+Information & Documentation: https://www.npmjs.com/
+ 
 GitHub: https://github.com/npm/npm
 
 # ORM:
 Sequelize v3 & Sequelize Command Line Interface (CLI)
 Information & Documentation: http://docs.sequelizejs.com/en/v3/
+
 GitHub: https://github.com/sequelize/cli  
 
 # Front-End framework:
 Angular 1.5.0
+
 Information & Documentation: https://angularjs.org/
