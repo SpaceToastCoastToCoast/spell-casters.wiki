@@ -1,1 +1,1 @@
-Welcome to the spell-casters wiki!
+Welcome to the SpellCasters wiki!
